@@ -6,6 +6,14 @@ Versioning: [SemVer](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [2.4.1] - 2026-12-23
+
+### Fixed
+- Public site: the EMPLOYMENT list is ordered by end date again. SMALL (2025-2026)
+  comes first, then Just AI, then CyberCapybara, whose entry said "2022 - NOW"
+  while the consultancy ran 2022-2024 and the last role is the one at SMALL.
+
+
 ## [2.4.0] - 2026-12-23
 
 Public-site content and two blog features from the December work (#23, #24, #26).
