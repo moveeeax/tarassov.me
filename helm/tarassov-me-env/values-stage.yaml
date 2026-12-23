@@ -32,15 +32,15 @@ baseDomain: tarassov.me
 
 tarassov-me:
   image:
-    tag: "2.4.0"
+    tag: "2.4.1"
 
 tarassov-me-frontend:
   image:
-    tag: "2.4.0"
+    tag: "2.4.1"
 
 tarassov-me-worker:
   image:
-    tag: "2.4.0"
+    tag: "2.4.1"
   app:
     baseUrl: https://app.stage.tarassov.me
   worker:
