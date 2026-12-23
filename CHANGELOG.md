@@ -6,6 +6,12 @@ Versioning: [SemVer](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+- Public site: the EMPLOYMENT list on the resume page gains the Platform
+  Engineer role at SMALL (2025-2026, Almaty, remote) between CyberCapybara and
+  Just AI, and `cv.pdf` is replaced with the current build of the CV, which adds
+  the same role and shortens the bullet lists of the older ones.
+
 ### Added
 - Atom feed at `GET /feed.xml`, per topic with `?topic=<topic>`: the 20 newest
   published posts with title, summary, published/updated time, topic and tags
