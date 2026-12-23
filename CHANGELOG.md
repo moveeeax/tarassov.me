@@ -6,6 +6,11 @@ Versioning: [SemVer](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-12-23
+
+Public-site content and two blog features from the December work (#23, #24, #26).
+
+
 ### Changed
 - Public site: the EMPLOYMENT list on the resume page gains the Platform
   Engineer role at SMALL (2025-2026, Almaty, remote) between CyberCapybara and
